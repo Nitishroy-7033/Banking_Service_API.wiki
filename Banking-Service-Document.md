@@ -50,9 +50,10 @@ Key Features
     "verificationDate": "DateTime",       
     "createdAt": "DateTime",              
     "updatedAt": "DateTime"               
-  }`
+}`
 
 ## Account 
+
 `{
     "accountId": "a1b2c3d4-5678-9101-1121-314151617181",
     "userId": "u1b2c3d4-5678-9101-1121-314151617181",
@@ -71,5 +72,5 @@ Key Features
     "createdAt": "2024-12-01T10:00:00Z",
     "updatedAt": "2025-01-10T15:45:00Z",
     "closedAt": null
-}
-  `
+}`
+
